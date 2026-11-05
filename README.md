@@ -4,6 +4,8 @@ Este proyecto consiste en una aplicación de escritorio interactiva desarrollada
 
 El generador está configurado y optimizado para cumplir con los requisitos académicos de generación de secuencias de números aleatorios (con la sugerencia de generar al menos $4096$ números con un periodo completo).
 
+<img width="1359" height="695" alt="glc_gif" src="https://github.com/user-attachments/assets/e6c9a5fc-e612-4669-afe0-be1347a9ace6" />
+
 ## Características Principales
 
 1. **Algoritmo de Generación (GLC):**
